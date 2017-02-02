@@ -58,7 +58,7 @@ mappingContext.setUserTypeResolver(new SimpleUserTypeResolver(cluster().getObjec
 return mappingContext;
 }
 
-8. User defined type hsould have the same name across everywhere. for e.g 
-* **@UserDefinedType("address_type")**
-* **@CassandraType(type = DataType.Name.UDT, userTypeName = "address_type")**
-* **CREATE TYPE address_type**
+8. User defined type should have the same name across everywhere. for e.g 
+ - **@UserDefinedType("address_type")**
+ - **@CassandraType(type = DataType.Name.UDT, userTypeName = "address_type")**
+ - **CREATE TYPE address_type**
