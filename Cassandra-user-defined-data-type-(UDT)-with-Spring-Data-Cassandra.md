@@ -1,7 +1,7 @@
 # How to use UserDefinedType(UDT) feature with Spring Data Cassandra : 
 
 ## 1. We need to use the latest jar of Spring data Cassandra (1.5.0.RELEASE)
-group: 'org.springframework.data', name: 'spring-data-cassandra', version: properties.'spring.data.cassandra.version'
+group: 'org.springframework.data', name: 'spring-data-cassandra', version: '1.5.0.RELEASE'
 
 ## 2. Make sure it uses below versions of the jar :
 
@@ -10,7 +10,7 @@ group: 'org.springframework.data', name: 'spring-data-cassandra', version: prope
 * spring.data.commons.version=1.13.0.RELEASE
 * spring.cql.version=1.5.0.RELEASE
  
-## 3. Create user defined type in cassandra : The type name should be same as defined in the pojo class
+## 3. Create user defined type in Cassandra : The type name should be same as defined in the POJO class
 
 # address data type
 CREATE TYPE address_type (
@@ -20,7 +20,7 @@ first_name text,
 phone text
 );
 
-## 4. Create column-family with one of the columns as UDT :
+## 4. Create column-family with one of the columns as UDT in Cassandra:
 
 # employee table
 CREATE TABLE employee(
@@ -39,7 +39,7 @@ public class Employee {
 private Address address;
 }
 
-## 6. Create domain class for the user defined type : We need to make sure that column name in the user defined type schema has to be same as filed name in the domain class. 
+## 6. Create domain class for the user defined type : We need to make sure that column name in the user defined type schema has to be same as field name in the domain class. 
 
 **@UserDefinedType("address_type")**
 public class Address {
