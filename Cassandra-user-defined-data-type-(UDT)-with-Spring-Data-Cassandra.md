@@ -5,10 +5,10 @@ group: 'org.springframework.data', name: 'spring-data-cassandra', version: prope
 
 ## 2. Make sure it uses below versions of the jar :
 
-datastax.cassandra.driver.version=3.1.3
-spring.data.cassandra.version=1.5.0.RELEASE
-spring.data.commons.version=1.13.0.RELEASE
-spring.cql.version=1.5.0.RELEASE
+* datastax.cassandra.driver.version=3.1.3
+* spring.data.cassandra.version=1.5.0.RELEASE
+* spring.data.commons.version=1.13.0.RELEASE
+* spring.cql.version=1.5.0.RELEASE
  
 ## 3. Create user defined type in cassandra : The type name should be same as defined in the pojo class
 
@@ -59,6 +59,6 @@ return mappingContext;
 }
 
 8. User defined type hsould have the same name across everywhere. for e.g 
-**@UserDefinedType("address_type")**
-**@CassandraType(type = DataType.Name.UDT, userTypeName = "address_type")**
-**CREATE TYPE address_type**
+* **@UserDefinedType("address_type")**
+* **@CassandraType(type = DataType.Name.UDT, userTypeName = "address_type")**
+* **CREATE TYPE address_type**
